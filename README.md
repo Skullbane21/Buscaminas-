@@ -42,3 +42,6 @@ Proyecto/
 ## Autoría y referencias
 * **Autoría:** Proyecto desarrollado con fines académicos.
 * **Referencias:** Durante el desarrollo de algunas funciones se realizaron consultas en [Stack Overflow](https://stackoverflow.com/).
+
+## INTEGRANTES
+* Juan Diego Cruz Pardo jcruzpar@unal.edu.co
